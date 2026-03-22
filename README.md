@@ -1,16 +1,24 @@
-## Hi there 👋
+Hi, I'm Marcus.  
+I'm an aspiring c++ developer who is currently working on a few projects to demonstrate my skills.  
+I am primarily interested in dealing with low-level memory management and developing programs that are practical and reliable.  
 
-<!--
-**marc3033/marc3033** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Skills: 
+C++, Basic SQL
 
-Here are some ideas to get you started:
+Concepts I am proficient with:
+OOP (Object-Oriented Programming), Pointers and Memory Management, Data Structures, and File I/O.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Tools: Github/Git, Visual Studio, VS Code, and CMake.
+
+FINISHED PROJECTS (Constantly Updating): 
+Bank Management System (C++):
+- Contains C++, STL, and File I/0.
+- Developed a system that uses pointers and dynamic memory(STL Containers) to manage multiple accounts on a device.  In the future I plan to change the way that Accounts are saved and add admin privileges to certain accounts.
+- Integrated fstream in order ensure data persistence.  In the future I plan to switch out my data persistence method to an SQL database.
+
+PRIORITY PROJECT (Currently Working On):
+Snake Game (C++/Raylib):
+ Goals
+-  Implement a real time game loop while managing coordinate logic.
+- Utilize STL containers efficiently for body segment tracking. 
+
