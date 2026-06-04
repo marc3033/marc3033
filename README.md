@@ -3,7 +3,7 @@ I'm an aspiring c++ developer who was a computer science major until I had a med
 I am primarily interested in dealing with low-level memory management and developing programs that are practical and reliable.  
 
 Skills: 
-C++, Basic SQL, Currently studying RayLib
+C++, Python, Basic SQL, Currently studying RayLib
 
 Concepts I am proficient with:
 OOP (Object-Oriented Programming), Pointers and Memory Management, Data Structures, and File I/O.
